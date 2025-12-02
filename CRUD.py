@@ -12,10 +12,10 @@ import mysql.connector #para conectar a la base de datos
 #crearemos el módulo que conectará python con la base de datos de 
 #mysql
 mybd=mysql.connector.connect(
-    host='localhost',
-    user='root',
-    password='1234',
-    database='tienda'#nombre de la base de datos
+    host='',
+    user='',
+    password='',
+    database=''#nombre de la base de datos
 )
 #crearemos un cursor (es un objeto que permite manipular una tabla de una 
 #base de datos)
